@@ -1,0 +1,20 @@
+{
+    "metadata": {
+        "total_projects": 1,
+        "timestamp": "2026-04-07T21:20:06.414533Z",
+        "fail_closed_validation": true,
+        "pipeline_version": "1.0.0"
+    },
+    "projects": [
+        {
+            "name": "transportability-meta-frontier",
+            "truthcert": false,
+            "oa": false,
+            "gaps": [
+                "Missing TruthCert declaration in README",
+                "Missing OA-only declaration"
+            ],
+            "evidence_locator": "C:\\Users\\user\\projects\\transportability-meta-frontier"
+        }
+    ]
+}

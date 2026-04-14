@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seer: Project Gap Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Seer Dashboard</h1>
+        <p>Offline-First E156 Portfolio Gap Analysis</p>
+    </header>
+
+    <main>
+        <section class="summary-cards">
+            <div class="card">
+                <h3>Total Projects Scanned</h3>
+                <p id="total-projects">0</p>
+            </div>
+            <div class="card">
+                <h3>Missing TruthCert</h3>
+                <p id="missing-truthcert">0</p>
+            </div>
+            <div class="card">
+                <h3>Paywall Blocked (Non-OA)</h3>
+                <p id="non-oa">0</p>
+            </div>
+        </section>
+
+        <section class="gap-list">
+            <h2>Detailed Gap Report</h2>
+            <div class="table-container">
+                <table id="gap-table">
+                    <thead>
+                        <tr>
+                            <th>Project</th>
+                            <th>TruthCert Compliance</th>
+                            <th>OA Status</th>
+                            <th>Identified Gaps</th>
+                        </tr>
+                    </thead>
+                    <tbody id="gap-body">
+                        <!-- Data populated by app.js -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

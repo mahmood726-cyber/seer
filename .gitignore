@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Gemini/Claude/AI Tools
+.gemini/
+.claude/
+.codex/
+.ai-navigator/
+.aider/
+
+# OS Files
+.DS_Store
+Thumbs.db
